@@ -15,6 +15,15 @@ I am currently a Ph.D. candidate in Control Science and Engineering at the Schoo
 ## News 🔥
 
 ###  Publications 🧾
+
+- 📄 [Mar. 2026] Object Tracking in the Real World: URVIS 2026 Study and Benchmark.
+Andong Lu, Zhaodong Ding, ..., Shilei Wang, et al.
+CVPRW 2026 URVIS Workshop.
+
+- 📄 [Mar. 2026] DCTrack: Divide-and-Conquer for Modality-Missing RGBT Tracking.
+Shilei Wang, Yipin Du, Yongkang Cheng, Pujian Lai, Dong Gao, Gong Cheng*.
+CVPRW 2026 URVIS Workshop.
+
 - 📄 [June. 2026] **LTSTrack:VisualTrackingwithLong-termTemporal.**  
   Zhaochuan Zeng, **Shilei Wang**, Yidong Song, Zhenhua Wang, J Ning*.  
   **Pattern Recognition (PR) (中科院一区; IF: 7.6).**
@@ -67,6 +76,7 @@ I am currently a Ph.D. candidate in Control Science and Engineering at the Schoo
 
 ###  Honors & Awards 🌟
 
+- 🥈 [Mar. 2026] 在CVPRW URVIS 2026 Object Tracking Challenge 中获得 Special Track **第二名**。
 - 🏆 [Oct. 2025] 获得**西北工业大学优秀博士研究生**。
 - 🏛️ [June. 2025] 获得**西北工业大学博士论文创新基金资助**。
 - 🥈 [Oct. 2024] “东方航天港·地卫二杯” 遥感影像智能处理算法大赛-弱小目标检测跟踪赛道 **二等奖**。
