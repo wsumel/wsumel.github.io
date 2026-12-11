@@ -9,7 +9,7 @@ affiliation: 西北工业大学
 
 ## 自我介绍 👨‍🎓
 
-我是西北工业大学自动化学院控制科学与工程专业的博士研究生，师从程塨教授。主要研究方向为视觉目标跟踪，重点关注高效模型设计、多模态感知及其在遥感影像场景中的应用。入选中国科协青年科技人才培育工程博士生专项计划，并主持2026年度国家自然科学基金青年学生基础研究项目（博士研究生）。
+我是西北工业大学自动化学院控制科学与工程专业的博士研究生，师从程塨教授。主要研究方向为视觉目标跟踪，重点关注高效模型设计、多模态感知及其在遥感影像场景中的应用。入选中国科协青年科技人才培育工程博士生专项计划，并获批2026年度国家自然科学基金青年学生基础研究项目（博士研究生）。
 
 ## 研究兴趣 🔍
 
@@ -109,7 +109,7 @@ IoUNet++ 被 IET Computer Vision 接收 🎉
 
 - 📄 [July 2025] **Exploring Pruning-based Efficient Object Tracking via Hybrid Knowledge Distillation.**  
   Y Song#, **S Wang#**, Z Zeng, J Zheng, Z Wang, J Ning*.  
-  **IEEE Transactions on Circuits and Systems for Video Technology (TCSVT) (中科院一区; IF: 11.1).**
+  **IEEE Transactions on Circuits and Systems for Video Technology (TCSVT) (中科院一区; IF: 10.8).**
 
 - 📄 [July 2025] **Multi-State Tracker: Enhancing Efficient Object Tracking via Multi-State Specialization and Interaction.**  
   **S Wang**, G Cheng*, P Lai, D Gao, J Han.  
@@ -117,11 +117,11 @@ IoUNet++ 被 IET Computer Vision 接收 🎉
 
 - 📄 [June 2025] **Cross-alignment for Efficient Visual Object Tracking.**  
   **S Wang**, M Liang, S Huang, J Ning*, G Cheng.  
-  **Pattern Recognition (PR) (中科院一区; IF: 7.6).**
+  **Pattern Recognition (PR) (中科院一区; IF: 9.1).**
 
 - 📄 [Sep. 2024] **Modelling of Multiple Spatial-Temporal Relations for Robust Visual Object Tracking.**  
   **S Wang**, Z Wang, Q Sun, G Cheng, J Ning*.  
-  **IEEE Transactions on Image Processing (TIP) (中科院一区; CCF-A类期刊; IF: 13.7).**
+  **IEEE Transactions on Image Processing (TIP) (中科院一区; CCF-A类期刊; IF: 15.3).**
 
 - 📄 [Feb. 2024] **IoUNet++: Spatial Cross-Layer Interaction-Based Bounding Box Regression for Visual Tracking.**  
   **S Wang**, Y Han, B Sun, J Ning*.  

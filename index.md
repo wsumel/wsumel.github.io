@@ -4,7 +4,7 @@ layout: homepage
 
 ## About Me 👨‍🎓
 
-I am a Ph.D. candidate in Control Science and Engineering at the School of Automation, Northwestern Polytechnical University, advised by Prof. Gong Cheng. My research focuses on visual object tracking, with an emphasis on efficient model design, multi-modal perception, and their application to remote sensing imagery. I have been selected for the CAST Young Sci-Tech Talent Cultivation Program (Doctoral Student Special Program), and I serve as Principal Investigator of the 2026 NSFC Young Student Basic Research Program (Ph.D. Track).
+I am a Ph.D. candidate in Control Science and Engineering at the School of Automation, Northwestern Polytechnical University, advised by Prof. Gong Cheng. My research focuses on visual object tracking, with an emphasis on efficient model design, multi-modal perception, and their application to remote sensing imagery. I have been selected for the CAST Young Sci-Tech Talent Cultivation Program (Doctoral Student Special Program), and I have been awarded the 2026 NSFC Young Student Basic Research Program (Ph.D. Track) as Principal Investigator.
 
 ## Research Interests 🔍
 
@@ -104,7 +104,7 @@ Our work on frame-by-frame annotation datasets got accepted by ACM MM 2021 (Oral
 
 - 📄 [July 2025] **Exploring Pruning-based Efficient Object Tracking via Hybrid Knowledge Distillation.**  
   Y Song#, **S Wang#**, Z Zeng, J Zheng, Z Wang, J Ning*.  
-  **IEEE Transactions on Circuits and Systems for Video Technology (TCSVT) (CAS Tier 1; IF: 11.1).**
+  **IEEE Transactions on Circuits and Systems for Video Technology (TCSVT) (CAS Tier 1; IF: 10.8).**
 
 - 📄 [July 2025] **Multi-State Tracker: Enhancing Efficient Object Tracking via Multi-State Specialization and Interaction.**  
   **S Wang**, G Cheng*, P Lai, D Gao, J Han.  
@@ -112,11 +112,11 @@ Our work on frame-by-frame annotation datasets got accepted by ACM MM 2021 (Oral
 
 - 📄 [June 2025] **Cross-alignment for Efficient Visual Object Tracking.**  
   **S Wang**, M Liang, S Huang, J Ning*, G Cheng.  
-  **Pattern Recognition (PR) (CAS Tier 1; IF: 7.6).**
+  **Pattern Recognition (PR) (CAS Tier 1; IF: 9.1).**
 
 - 📄 [Sep. 2024] **Modelling of Multiple Spatial-Temporal Relations for Robust Visual Object Tracking.**  
   **S Wang**, Z Wang, Q Sun, G Cheng, J Ning*.  
-  **IEEE Transactions on Image Processing (TIP) (CAS Tier 1; CCF-A; IF: 13.7).**
+  **IEEE Transactions on Image Processing (TIP) (CAS Tier 1; CCF-A; IF: 15.3).**
 
 - 📄 [Feb. 2024] **IoUNet++: Spatial Cross-Layer Interaction-Based Bounding Box Regression for Visual Tracking.**  
   **S Wang**, Y Han, B Sun, J Ning*.  
