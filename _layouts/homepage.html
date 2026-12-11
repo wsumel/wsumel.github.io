@@ -6,7 +6,7 @@
     <meta charset="UTF-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="{{ site.description }}">
+    <meta name="description" content="{{ page.description | default: site.description }}">
     {% if site.keywords %}
     <meta name="keywords" content="{{ site.keywords }}">
     {% endif %}
@@ -50,7 +50,11 @@
         <br>
         {% endif %}
         {% if site.affiliation %}
+        {% if site.affiliation_link %}
         <a href="{{ site.affiliation_link }}" rel="noopener"><autocolor>{{ page.affiliation | default: site.affiliation }}</autocolor></a>
+        {% else %}
+        <autocolor>{{ page.affiliation | default: site.affiliation }}</autocolor>
+        {% endif %}
         <br>
         {% endif %}
         {% if site.email %}

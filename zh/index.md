@@ -151,7 +151,7 @@ IoUNet++ 被 IET Computer Vision 接收 🎉
 
 ---
 
-## 学术服务 🙌
+## 学术兼职 🙌
 
 担任 **CVPR、ICCV、ICML、AAAI、ACM MM、IEEE TCSVT、Pattern Recognition** 等顶级会议与期刊的**审稿人**。
 
