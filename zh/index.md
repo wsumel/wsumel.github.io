@@ -18,8 +18,6 @@ affiliation: 西北工业大学
 - **计算机视觉：** 视觉目标跟踪、高效模型、多模态信息融合
 
 
-## 最新动态 🔥
-
 ###  论文发表 🧾
 
 - 📄 [Dec. 2026] **DPGTrack: Explicit Depth-Prior Guidance for RGB-D Tracking.**  

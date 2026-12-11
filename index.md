@@ -14,8 +14,6 @@ I am currently a Ph.D. candidate in Control Science and Engineering at the Schoo
 - **Computer Vision:** Visual Object Tracking, Efficient Model, Multimodal Information Fusion
 
 
-## News 🔥
-
 ###  Publications 🧾
 
 - 📄 [Dec. 2026] **DPGTrack: Explicit Depth-Prior Guidance for RGB-D Tracking.**  
