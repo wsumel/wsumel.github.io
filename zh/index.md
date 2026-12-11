@@ -20,7 +20,7 @@ affiliation: 西北工业大学
 <div class="news-scroll" markdown="1">
 
 2026/12  
-担任2026年度国家自然科学基金青年学生基础研究项目（博士研究生）负责人 🎉
+获批2026年度国家自然科学基金青年学生基础研究项目（博士研究生）🎉
 
 2026/12  
 DPGTrack 被 AAAI 2027 接收 🎉
@@ -62,7 +62,7 @@ IEEE TCSVT、Pattern Recognition、ACM MM 2025（Oral）三篇论文接收 🎉
 Pattern Recognition 与《航空学报》两篇论文接收
 
 2025/06  
-主持西北工业大学博士论文创新基金 🎉
+获批西北工业大学博士论文创新基金 🎉
 
 2025/04  
 论文关于说话人与听者扩散生成模型的研究被 ICMR 2025 接收 🎉

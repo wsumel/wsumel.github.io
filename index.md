@@ -15,7 +15,7 @@ I am a Ph.D. candidate in Control Science and Engineering at the School of Autom
 <div class="news-scroll" markdown="1">
 
 2026/12  
-Serving as Principal Investigator of the 2026 NSFC Young Student Basic Research Program (Ph.D. Track)! 🎉
+Awarded the 2026 NSFC Young Student Basic Research Program (Ph.D. Track) as Principal Investigator! 🎉
 
 2026/12  
 DPGTrack got accepted by AAAI 2027! 🎉
