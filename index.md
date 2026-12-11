@@ -4,12 +4,11 @@ layout: homepage
 
 ## About Me 👨‍🎓
 
-<!-- I am a Ph.D. student at ... -->
-I am currently a Ph.D. candidate in Control Science and Engineering at the School of Automation, Northwestern Polytechnical University, under the supervision of Professor Gong Cheng. My research interests include visual object tracking, multimodal information fusion, and efficient model. My related works have been published in top-tier venues such as AAAI, ACM MM, IEEE TIP, IEEE TCSVT, Pattern Recognition, and ICMR.
+I am a Ph.D. candidate in Control Science and Engineering at the School of Automation, Northwestern Polytechnical University, advised by Prof. Gong Cheng. My research focuses on visual object tracking, with an emphasis on efficient model design, multi-modal perception, and their application to remote sensing imagery. I have been selected for the CAST Young Sci-Tech Talent Cultivation Program (Doctoral Student Special Program), and I serve as Principal Investigator of the 2026 NSFC Young Student Basic Research Program (Ph.D. Track).
 
 ## Research Interests 🔍
 
-- **Computer Vision:** Visual Object Tracking, Efficient Model, Multimodal Information Fusion
+- **Visual Object Tracking:** efficient model design, multi-modal perception, remote sensing imagery
 
 
 ###  Publications 🧾
@@ -82,7 +81,7 @@ I am currently a Ph.D. candidate in Control Science and Engineering at the Schoo
 
 ###  Honors 🌟
 
-- 🏛️ [Dec. 2026] Principal Investigator, **NSFC Young Student Basic Research Grant (Doctoral Students)**.
+- 🏛️ [Dec. 2026] Principal Investigator, **NSFC Young Student Basic Research Program (Ph.D. Track)**.
 - 🎖️ [Nov. 2026] Selected into the **CAST Young Sci-Tech Talent Cultivation Program (Doctoral Student Special Program)**.
 - 📝 [May 2026] **ICML 2026 Silver Reviewer**.
 - 🌟 [Oct. 2025] **Outstanding Doctoral Student**, Northwestern Polytechnical University.
