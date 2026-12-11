@@ -11,6 +11,80 @@ affiliation: 西北工业大学
 
 我是西北工业大学自动化学院控制科学与工程专业的博士研究生，师从程塨教授。主要研究方向为视觉目标跟踪，重点关注高效模型设计、多模态感知及其在遥感影像场景中的应用。入选中国科协青年科技人才培育工程博士生专项计划，并主持2026年度国家自然科学基金青年学生基础研究项目（博士研究生）。
 
+## 最新动态 🔥
+
+2026/12  
+担任2026年度国家自然科学基金青年学生基础研究项目（博士研究生）负责人 🎉
+
+2026/12  
+DPGTrack 被 AAAI 2027 接收 🎉
+
+2026/11  
+入选中国科协青年科技人才培育工程博士生专项计划 🎉
+
+2026/11  
+论文关于动态计算量调整的高效跟踪研究被 IEEE TIP 接收 🎉
+
+2026/08  
+获“东方慧眼杯”遥感影像智能处理算法大赛 弱小目标检测跟踪赛道一等奖 🎉
+
+2026/06  
+LTSTrack 被 Pattern Recognition 接收 🎉
+
+2026/05  
+获评 ICML 2026 银牌审稿人（Silver Reviewer）🎉
+
+2026/03  
+DCTrack 被 CVPRW 2026 接收 🎉
+
+2026/03  
+URVIS 2026 真实场景跟踪基准被 CVPRW 2026 接收 🎉
+
+2025/11  
+论文关于多模态融合与时序解耦传播的研究被 AAAI 2026 接收 🎉
+
+2025/10  
+获评西北工业大学优秀博士研究生 🎉
+
+2025/07  
+IEEE TCSVT、Pattern Recognition、ACM MM 2025（Oral）三篇论文接收 🎉
+
+2025/07  
+论文关于代表性 token 挖掘的 RGB-T 跟踪研究被 Pattern Recognition 接收 🎉
+
+2025/06  
+Pattern Recognition 与《航空学报》两篇论文接收
+
+2025/06  
+主持西北工业大学博士论文创新基金 🎉
+
+2025/04  
+论文关于说话人与听者扩散生成模型的研究被 ICMR 2025 接收 🎉
+
+2024/10  
+获“东方航天港·地卫二杯”遥感影像智能处理算法大赛二等奖
+
+2024/09  
+论文关于多时空关系建模的鲁棒跟踪研究被 IEEE TIP 接收 🎉
+
+2024/08  
+论文关于 CNN 与 Transformer 双向交互的研究被 IEEE TCSVT 接收 🎉
+
+2024/06  
+获西北农林科技大学优秀硕士学位论文 🎉
+
+2024/03  
+论文被 IEEE TCSVT 接收 🎉
+
+2024/02  
+IoUNet++ 被 IET Computer Vision 接收 🎉
+
+2021/10  
+获 ECV2021 极市计算机视觉开发者榜单大赛一等奖
+
+2021/10  
+论文被 ACM MM 2021 接收（Oral）🎉
+
 ## 研究兴趣 🔍
 
 - **视觉目标跟踪：** 高效模型设计、多模态感知、遥感影像场景应用
@@ -18,69 +92,39 @@ affiliation: 西北工业大学
 
 ###  论文发表 🧾
 
-- 📄 [Dec. 2026] **DPGTrack: Explicit Depth-Prior Guidance for RGB-D Tracking.**  
-  Yisong Liu, Xiantao Hu, **Shilei Wang**, Jinbo Zhang, Junlong Cheng, Min Zhu.  
-  **The 41st Annual AAAI Conference on Artificial Intelligence (AAAI 2027) (CCF-A类会议).**
-
 - 📄 [Nov. 2026] **Dynamic Computational Load Adjustment Based on Scene Adaptation for Efficient Object Tracking.**  
   **S Wang**, P Lai, J Ning, G Cheng*.  
   **IEEE Transactions on Image Processing (TIP) (中科院一区; CCF-A类期刊).**
-
-- 📄 [Mar. 2026] **Object Tracking in the Real World: URVIS 2026 Study and Benchmark.**  
-  Andong Lu, Zhaodong Ding, ..., **Shilei Wang**, et al.  
-  **CVPRW 2026 URVIS Workshop.**
 
 - 📄 [Mar. 2026] **DCTrack: Divide-and-Conquer for Modality-Missing RGBT Tracking.**  
   **Shilei Wang**, Yipin Du, Yongkang Cheng, Pujian Lai, Dong Gao, Gong Cheng*.  
   **CVPRW 2026 URVIS Workshop.**
 
-- 📄 [June. 2026] **LTSTrack: Visual Tracking with Long-term Temporal.**  
-  Zhaochuan Zeng, **Shilei Wang**, Yidong Song, Zhenhua Wang, J Ning*.  
-  **Pattern Recognition (PR) (中科院一区; IF: 7.6).**
-
 - 📄 [Nov. 2025] **Exploring Modality-Aware Fusion and Decoupled Temporal Propagation for Multi-Modal Object Tracking.**  
   **Shilei Wang**, Pujian Lai, Dong Gao, Jifeng Ning, Gong Cheng*.  
   **The 40th Annual AAAI Conference on Artificial Intelligence (AAAI) (CCF-A类会议).**
 
-- 📄 [July. 2025] **Exploring Pruning-based Efficient Object Tracking via Hybrid Knowledge Distillation.**  
+- 📄 [July 2025] **Exploring Pruning-based Efficient Object Tracking via Hybrid Knowledge Distillation.**  
   Y Song#, **S Wang#**, Z Zeng, J Zheng, Z Wang, J Ning*.  
-  **IEEE Transactions on Circuits and Systems for Video Technology (TCSVT)(中科院一区; IF: 11.1).**
+  **IEEE Transactions on Circuits and Systems for Video Technology (TCSVT) (中科院一区; IF: 11.1).**
 
-- 📄 [July. 2025] **Mining Representative Tokens via Transformer-based Multi-Modal Interaction for RGB-T Tracking.**  
-  P Lai, D Gao, **S Wang**, G Cheng*.  
-  **Pattern Recognition (PR)(中科院一区; IF: 7.6).**
-
-- 📄 [July. 2025] **Multi-State Tracker: Enhancing Efficient Object Tracking via Multi-State Specialization and Interaction.**  
+- 📄 [July 2025] **Multi-State Tracker: Enhancing Efficient Object Tracking via Multi-State Specialization and Interaction.**  
   **S Wang**, G Cheng*, P Lai, D Gao, J Han.  
   **ACM Multimedia (ACM MM 2025) (CCF-A类会议; Oral).**
 
-- 📄 [June. 2025] **Cross-alignment for Efficient Visual Object Tracking.**  
+- 📄 [June 2025] **Cross-alignment for Efficient Visual Object Tracking.**  
   **S Wang**, M Liang, S Huang, J Ning*, G Cheng.  
   **Pattern Recognition (PR) (中科院一区; IF: 7.6).**
-  
-- 📄 [June. 2025] **基于特征协同重构的RGB-T无人机目标跟踪.**  
-  D Gao, P Lai, **S Wang**, G Cheng*.  
-  **航空学报 (EI; 航空航天类中文期刊第一).**
-
-- 📄 [Apr. 2025] **Inter-Diffusion Generation Model of Speakers and Listeners for Effective Communication.**  
-  J Huang, Y Cheng*, M Yu, G Han, J Li, J Zhang, **S Wang**, X Gu.  
-  **International Conference on Multimedia Retrieval (ICMR 2025) (CCF-B类会议).**
 
 - 📄 [Sep. 2024] **Modelling of Multiple Spatial-Temporal Relations for Robust Visual Object Tracking.**  
   **S Wang**, Z Wang, Q Sun, G Cheng, J Ning*.  
   **IEEE Transactions on Image Processing (TIP) (中科院一区; CCF-A类期刊; IF: 13.7).**
 
-- 📄 [Aug. 2024] **Bidirectional Interaction of CNN and Transformer Features for Visual Tracking.**  
-  B Sun, Z Wang, **S Wang**, Y Cheng, J Ning*.  
-  **IEEE Transactions on Circuits and Systems for Video Technology (TCSVT) (中科院一区; IF: 11.1).**
-
 - 📄 [Feb. 2024] **IoUNet++: Spatial Cross-Layer Interaction-Based Bounding Box Regression for Visual Tracking.**  
   **S Wang**, Y Han, B Sun, J Ning*.  
   **IET Computer Vision.**
 
-- 📄 [Oct. 2021] **Do We Really Need Frame-by-Frame Annotation Datasets for Object Tracking?**  
-  L Hu, S Huang, **S Wang**, W Liu, J Ning*.  
-  **ACM Multimedia (ACM MM 2021) (CCF-A类会议; Oral).**
+<sub>* 通讯作者。 # 共同一作。</sub>
 
 ---
 
