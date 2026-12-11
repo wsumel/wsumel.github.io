@@ -20,13 +20,13 @@ I am currently a Ph.D. candidate in Control Science and Engineering at the Schoo
   **S Wang**, P Lai, J Ning, G Cheng*.  
   **IEEE Transactions on Image Processing (TIP) (中科院一区; CCF-A类期刊).**
 
-- 📄 [Mar. 2026] Object Tracking in the Real World: URVIS 2026 Study and Benchmark.
-Andong Lu, Zhaodong Ding, ..., Shilei Wang, et al.
-CVPRW 2026 URVIS Workshop.
+- 📄 [Mar. 2026] **Object Tracking in the Real World: URVIS 2026 Study and Benchmark.**  
+  Andong Lu, Zhaodong Ding, ..., **Shilei Wang**, et al.  
+  **CVPRW 2026 URVIS Workshop.**
 
-- 📄 [Mar. 2026] DCTrack: Divide-and-Conquer for Modality-Missing RGBT Tracking.
-Shilei Wang, Yipin Du, Yongkang Cheng, Pujian Lai, Dong Gao, Gong Cheng*.
-CVPRW 2026 URVIS Workshop.
+- 📄 [Mar. 2026] **DCTrack: Divide-and-Conquer for Modality-Missing RGBT Tracking.**  
+  **Shilei Wang**, Yipin Du, Yongkang Cheng, Pujian Lai, Dong Gao, Gong Cheng*.  
+  **CVPRW 2026 URVIS Workshop.**
 
 - 📄 [June. 2026] **LTSTrack:VisualTrackingwithLong-termTemporal.**  
   Zhaochuan Zeng, **Shilei Wang**, Yidong Song, Zhenhua Wang, J Ning*.  
