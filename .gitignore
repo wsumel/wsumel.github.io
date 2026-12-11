@@ -5,3 +5,14 @@ Gemfile.lock
 .DS_Store
 .jekyll-cache
 git-update.sh
+
+# macOS metadata files
+._*
+**/._*
+.AppleDouble
+__MACOSX/
+
+# editors
+.vscode/
+.idea/
+*.swp
