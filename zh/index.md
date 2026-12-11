@@ -7,8 +7,6 @@ position: 博士研究生
 affiliation: 西北工业大学
 ---
 
-<p align="center"><a href="/">🌏 English Version</a></p>
-
 ## 关于我 👨‍🎓
 
 我是西北工业大学自动化学院控制科学与工程专业的博士研究生，本科与硕士均毕业于西北农林科技大学信息工程学院计算机科学与技术专业。主要研究方向为视觉目标跟踪、多模态信息融合与高效模型，相关成果发表于 AAAI、ACM MM、IEEE TIP、IEEE TCSVT、Pattern Recognition、ICMR 等国际顶级期刊与会议。
