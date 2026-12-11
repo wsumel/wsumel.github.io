@@ -81,7 +81,9 @@ I am currently a Ph.D. candidate in Control Science and Engineering at the Schoo
 ###  Honors & Awards 🌟
 
 - 🥈 [Mar. 2026] 在CVPRW URVIS 2026 Object Tracking Challenge 中获得 Special Track **第二名**。
+- 🏆 [2026] 入选**中国科协青年科技人才培育工程博士生专项计划**。
 - 🏆 [Oct. 2025] 获得**西北工业大学优秀博士研究生**。
+- 🥇 [2025] “东方慧眼杯” 遥感影像智能处理算法大赛-弱小目标检测跟踪赛道 **一等奖**。
 - 🏛️ [June. 2025] 获得**西北工业大学博士论文创新基金资助**。
 - 🥈 [Oct. 2024] “东方航天港·地卫二杯” 遥感影像智能处理算法大赛-弱小目标检测跟踪赛道 **二等奖**。
 <!-- - 🎓 [June. 2024] 获得**西北农林科技大学校级优秀学术学位硕士学位论文**。  -->
