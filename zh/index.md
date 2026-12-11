@@ -1,50 +1,114 @@
-<!-- ---
-layout: page
---- -->
+---
+layout: homepage
+lang: zh-CN
+title: 王世磊
+h1: 王世磊
+position: 博士研究生
+affiliation: 西北工业大学
+---
+
+<p align="center"><a href="/">🌏 English Version</a></p>
 
 ## 关于我 👨‍🎓
 
-我是王世磊，西北工业大学自动化学院控制科学与工程专业的在读博士研究生，本科与硕士均毕业于西北农林科技大学信息工程学院计算机科学与技术专业。我的主要研究方向是视觉目标跟踪，包括RGB单模态跟踪、轻量化跟踪算法、多模态目标跟踪（RGB-T、RGB-D、RGB-E等）。我致力于开发高效且鲁棒的跟踪算法以满足实际应用需求。
+我是西北工业大学自动化学院控制科学与工程专业的博士研究生，本科与硕士均毕业于西北农林科技大学信息工程学院计算机科学与技术专业。主要研究方向为视觉目标跟踪、多模态信息融合与高效模型，相关成果发表于 AAAI、ACM MM、IEEE TIP、IEEE TCSVT、Pattern Recognition、ICMR 等国际顶级期刊与会议。
 
 ## 研究兴趣 🔍
-- **计算机视觉：** 目标跟踪、高效模型、多模态模型
+
+- **计算机视觉：** 视觉目标跟踪、高效模型、多模态信息融合
+
 
 ## 最新动态 🔥
-- 🏛️ **[2026年12月]** 主持 ***2026年度国家自然科学基金青年学生基础研究项目（博士研究生）***。
-- 📄 **[2026年12月]** 我们的论文关于RGB-D目标跟踪的研究被 ***AAAI 2027*** 接收（CCF-A）。
-- 🎖️ **[2026年11月]** 入选 ***中国科协青年科技人才培育工程博士生专项计划***。
-- 📄 **[2026年11月]** 我的一作论文关于高效目标跟踪的研究被 ***IEEE TIP*** 接收（第一作者；CCF-A；JCR Q1）。
-- 🥇 **[2026年8月]** 获得 “东方慧眼杯”遥感影像智能处理算法大赛 弱小目标检测跟踪赛道一等奖。
-- 📝 **[2026年5月]** 获得 ***ICML 2026 银牌审稿人（Silver Reviewer）***。
-- 📄 **[2026年3月]** 我的一作论文关于模态缺失RGBT跟踪的研究被 ***CVPRW 2026*** 接收。
-- 📄 **[2026年3月]** 我们的论文关于真实场景目标跟踪基准 URVIS 2026 的研究被 ***CVPRW 2026*** 接收。
-- 🏆 **[2025年10月]** 获得 ***西北工业大学优秀博士研究生*** 称号。
-- 📄 **[2025年7月]** 我们的论文关于高效目标跟踪的研究被 ***IEEE TCSVT*** 接收（共同一作；CCF-B；JCR Q1；IF 11.1）。
-- 📄 **[2025年7月]** 我们的论文关于RGB-T目标跟踪的研究被 ***Pattern Recognition*** 接收（CCF-B；JCR Q1；IF 7.6）。
-- 📄 **[2025年7月]** 我的一作论文关于高效目标跟踪的研究被 ***ACM MM 2025*** 接收（第一作者；口头报告；CCF-A）。
-- 📄 **[2025年6月]** 我的一作论文关于高效目标跟踪的研究被 ***Pattern Recognition*** 接收（第一作者；CCF-B；JCR Q1；IF 7.6）。
-- 📄 **[2025年6月]** 我们的论文关于无人机目标跟踪的研究被 ***《航空学报》*** 接收（EI检索）。
-- 🏛️ **[2025年6月]** 主持 ***西北工业大学博士论文创新基金***。
-- 📄 **[2025年4月]** 我们的论文关于手势生成的研究被 ***ICMR 2025*** 接收（CCF-B）。
-- 🥈 **[2024年10月]** 获得 “东方航天港·地卫二杯”遥感图像智能处理算法大赛 小弱目标检测与跟踪赛道二等奖。
-- 📄 **[2024年9月]** 我的一作论文被 ***IEEE TIP*** 接收（第一作者；CCF-A；JCR Q1；IF 13.7），并在西北农林科技大学官网以科研进展新闻报道。
-- 🎓 **[2024年6月]** 获得 ***西北农林科技大学优秀硕士学位论文***。
-- 📄 **[2024年3月]** 我们的论文被 ***IEEE TCSVT*** 接收（CCF-B；JCR Q1；IF 11.1）。
-- 📄 **[2024年2月]** 我的一作论文被 ***IET Computer Vision*** 接收（第一作者；CCF-C）。
-- 🥇 **[2021年10月]** 获得 ECV2021 极市计算机视觉开发者排行榜 驾驶员不良驾驶行为识别赛道一等奖。
-- 📄 **[2021年10月]** 我们的论文被 ***ACM MM 2021*** 接收（口头报告；CCF-A）。
-- 🥉 **[2019年10月]** 获得 中国高校计算机大赛 移动应用创新赛全国三等奖。
-- 🥉 **[2019年4月]** 获得 中国高校计算机大赛 团队程序设计天梯赛全国三等奖。
+
+###  论文发表 🧾
+
+- 📄 [Dec. 2026] **DPGTrack: Explicit Depth-Prior Guidance for RGB-D Tracking.**  
+  Yisong Liu, Xiantao Hu, **Shilei Wang**, Jinbo Zhang, Junlong Cheng, Min Zhu.  
+  **The 41st Annual AAAI Conference on Artificial Intelligence (AAAI 2027) (CCF-A类会议).**
+
+- 📄 [Nov. 2026] **Dynamic Computational Load Adjustment Based on Scene Adaptation for Efficient Object Tracking.**  
+  **S Wang**, P Lai, J Ning, G Cheng*.  
+  **IEEE Transactions on Image Processing (TIP) (中科院一区; CCF-A类期刊).**
+
+- 📄 [Mar. 2026] **Object Tracking in the Real World: URVIS 2026 Study and Benchmark.**  
+  Andong Lu, Zhaodong Ding, ..., **Shilei Wang**, et al.  
+  **CVPRW 2026 URVIS Workshop.**
+
+- 📄 [Mar. 2026] **DCTrack: Divide-and-Conquer for Modality-Missing RGBT Tracking.**  
+  **Shilei Wang**, Yipin Du, Yongkang Cheng, Pujian Lai, Dong Gao, Gong Cheng*.  
+  **CVPRW 2026 URVIS Workshop.**
+
+- 📄 [June. 2026] **LTSTrack: Visual Tracking with Long-term Temporal.**  
+  Zhaochuan Zeng, **Shilei Wang**, Yidong Song, Zhenhua Wang, J Ning*.  
+  **Pattern Recognition (PR) (中科院一区; IF: 7.6).**
+
+- 📄 [Nov. 2025] **Exploring Modality-Aware Fusion and Decoupled Temporal Propagation for Multi-Modal Object Tracking.**  
+  **Shilei Wang**, Pujian Lai, Dong Gao, Jifeng Ning, Gong Cheng*.  
+  **The 40th Annual AAAI Conference on Artificial Intelligence (AAAI) (CCF-A类会议).**
+
+- 📄 [July. 2025] **Exploring Pruning-based Efficient Object Tracking via Hybrid Knowledge Distillation.**  
+  Y Song#, **S Wang#**, Z Zeng, J Zheng, Z Wang, J Ning*.  
+  **IEEE Transactions on Circuits and Systems for Video Technology (TCSVT)(中科院一区; IF: 11.1).**
+
+- 📄 [July. 2025] **Mining Representative Tokens via Transformer-based Multi-Modal Interaction for RGB-T Tracking.**  
+  P Lai, D Gao, **S Wang**, G Cheng*.  
+  **Pattern Recognition (PR)(中科院一区; IF: 7.6).**
+
+- 📄 [July. 2025] **Multi-State Tracker: Enhancing Efficient Object Tracking via Multi-State Specialization and Interaction.**  
+  **S Wang**, G Cheng*, P Lai, D Gao, J Han.  
+  **ACM Multimedia (ACM MM 2025) (CCF-A类会议; Oral).**
+
+- 📄 [June. 2025] **Cross-alignment for Efficient Visual Object Tracking.**  
+  **S Wang**, M Liang, S Huang, J Ning*, G Cheng.  
+  **Pattern Recognition (PR) (中科院一区; IF: 7.6).**
+  
+- 📄 [June. 2025] **基于特征协同重构的RGB-T无人机目标跟踪.**  
+  D Gao, P Lai, **S Wang**, G Cheng*.  
+  **航空学报 (EI; 航空航天类中文期刊第一).**
+
+- 📄 [Apr. 2025] **Inter-Diffusion Generation Model of Speakers and Listeners for Effective Communication.**  
+  J Huang, Y Cheng*, M Yu, G Han, J Li, J Zhang, **S Wang**, X Gu.  
+  **International Conference on Multimedia Retrieval (ICMR 2025) (CCF-B类会议).**
+
+- 📄 [Sep. 2024] **Modelling of Multiple Spatial-Temporal Relations for Robust Visual Object Tracking.**  
+  **S Wang**, Z Wang, Q Sun, G Cheng, J Ning*.  
+  **IEEE Transactions on Image Processing (TIP) (中科院一区; CCF-A类期刊; IF: 13.7).**
+
+- 📄 [Aug. 2024] **Bidirectional Interaction of CNN and Transformer Features for Visual Tracking.**  
+  B Sun, Z Wang, **S Wang**, Y Cheng, J Ning*.  
+  **IEEE Transactions on Circuits and Systems for Video Technology (TCSVT) (中科院一区; IF: 11.1).**
+
+- 📄 [Feb. 2024] **IoUNet++: Spatial Cross-Layer Interaction-Based Bounding Box Regression for Visual Tracking.**  
+  **S Wang**, Y Han, B Sun, J Ning*.  
+  **IET Computer Vision (CCF-C; IF: 2.3).**
+
+- 📄 [Oct. 2021] **Do We Really Need Frame-by-Frame Annotation Datasets for Object Tracking?**  
+  L Hu, S Huang, **S Wang**, W Liu, J Ning*.  
+  **ACM Multimedia (ACM MM 2021) (CCF-A类会议; Oral).**
+
+---
+
+###  荣誉 🌟
+
+- 🏛️ [Dec. 2026] 主持**2026年度国家自然科学基金青年学生基础研究项目（博士研究生）**。
+- 🎖️ [Nov. 2026] 入选**中国科协青年科技人才培育工程博士生专项计划**。
+- 📝 [May 2026] 获得 **ICML 2026 银牌审稿人 (Silver Reviewer)**。
+- 🌟 [Oct. 2025] 获得**西北工业大学优秀博士研究生**。
+- 🏛️ [June. 2025] 主持**西北工业大学博士论文创新基金**。
+- 🎓 [June. 2024] 获得**西北农林科技大学优秀硕士学位论文**。
+
+---
+
+###  竞赛奖励 🏅
+
+- 🥇 [Aug. 2026] “东方慧眼杯” 遥感影像智能处理算法大赛-弱小目标检测跟踪赛道 **一等奖**。
+- 🥈 [Mar. 2026] 在CVPRW URVIS 2026 Object Tracking Challenge 中获得 Special Track **第二名**。
+- 🥈 [Oct. 2024] “东方航天港·地卫二杯” 遥感影像智能处理算法大赛-弱小目标检测跟踪赛道 **二等奖**。
+- 🥇 [Oct. 2021] 获得ECV2021年极市计算机视觉开发者榜单大赛-驾驶员不良驾驶识别赛道 **第一名**。
 
 ---
 
 ## 学术服务 🙌
 
 担任 **CVPR、ICCV、ICML、AAAI、ACM MM、IEEE TCSVT、Pattern Recognition** 等顶级会议与期刊的**审稿人**。
-
----
-
-<p align="center">
-  <a href="/">🇬🇧 English Version</a>
-</p>
 

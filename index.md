@@ -2,6 +2,8 @@
 layout: homepage
 ---
 
+<p align="center"><a href="/zh/">🌏 中文版</a></p>
+
 ## About Me 👨‍🎓
 
 <!-- I am a Ph.D. student at ... -->
