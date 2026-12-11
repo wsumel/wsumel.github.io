@@ -16,6 +16,10 @@ I am currently a Ph.D. candidate in Control Science and Engineering at the Schoo
 
 ###  Publications 🧾
 
+- 📄 [Dec. 2026] **DPGTrack: Explicit Depth-Prior Guidance for RGB-D Tracking.**  
+  Yisong Liu, Xiantao Hu, **Shilei Wang**, Jinbo Zhang, Junlong Cheng, Min Zhu.  
+  **The 41st Annual AAAI Conference on Artificial Intelligence (AAAI 2027) (CCF-A类会议).**
+
 - 📄 [Nov. 2026] **Dynamic Computational Load Adjustment Based on Scene Adaptation for Efficient Object Tracking.**  
   **S Wang**, P Lai, J Ning, G Cheng*.  
   **IEEE Transactions on Image Processing (TIP) (中科院一区; CCF-A类期刊).**
