@@ -86,6 +86,7 @@ I am currently a Ph.D. candidate in Control Science and Engineering at the Schoo
 
 - 🏛️ [Dec. 2026] 主持**2026年度国家自然科学基金青年学生基础研究项目（博士研究生）**。
 - 🎖️ [Nov. 2026] 入选**中国科协青年科技人才培育工程博士生专项计划**。
+- 📝 [Jan. 2026] 获得 **ICML 银牌审稿人 (Silver Reviewer)**。
 - 🌟 [Oct. 2025] 获得**西北工业大学优秀博士研究生**。
 - 🏛️ [June. 2025] 主持**西北工业大学博士论文创新基金**。
 - 🎓 [June. 2024] 获得**西北农林科技大学优秀硕士学位论文**。
