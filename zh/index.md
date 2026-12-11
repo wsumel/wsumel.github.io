@@ -80,7 +80,7 @@ affiliation: 西北工业大学
 
 - 📄 [Feb. 2024] **IoUNet++: Spatial Cross-Layer Interaction-Based Bounding Box Regression for Visual Tracking.**  
   **S Wang**, Y Han, B Sun, J Ning*.  
-  **IET Computer Vision (CCF-C; IF: 2.3).**
+  **IET Computer Vision.**
 
 - 📄 [Oct. 2021] **Do We Really Need Frame-by-Frame Annotation Datasets for Object Tracking?**  
   L Hu, S Huang, **S Wang**, W Liu, J Ning*.  
