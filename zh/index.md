@@ -97,7 +97,7 @@ IoUNet++ 被 IET Computer Vision 接收 🎉
 
 - 📄 [Nov. 2026] **Dynamic Computational Load Adjustment Based on Scene Adaptation for Efficient Object Tracking.**  
   **S Wang**, P Lai, J Ning, G Cheng*.  
-  **IEEE Transactions on Image Processing (TIP) (中科院一区; CCF-A类期刊).**
+  **IEEE Transactions on Image Processing (TIP) (中科院一区; CCF-A类期刊; IF: 15.3).**
 
 - 📄 [Mar. 2026] **DCTrack: Divide-and-Conquer for Modality-Missing RGBT Tracking.**  
   **Shilei Wang**, Yipin Du, Yongkang Cheng, Pujian Lai, Dong Gao, Gong Cheng*.  

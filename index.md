@@ -92,7 +92,7 @@ Our work on frame-by-frame annotation datasets got accepted by ACM MM 2021 (Oral
 
 - 📄 [Nov. 2026] **Dynamic Computational Load Adjustment Based on Scene Adaptation for Efficient Object Tracking.**  
   **S Wang**, P Lai, J Ning, G Cheng*.  
-  **IEEE Transactions on Image Processing (TIP) (CAS Tier 1; CCF-A).**
+  **IEEE Transactions on Image Processing (TIP) (CAS Tier 1; CCF-A; IF: 15.3).**
 
 - 📄 [Mar. 2026] **DCTrack: Divide-and-Conquer for Modality-Missing RGBT Tracking.**  
   **Shilei Wang**, Yipin Du, Yongkang Cheng, Pujian Lai, Dong Gao, Gong Cheng*.  
