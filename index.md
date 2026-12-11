@@ -32,7 +32,7 @@ I am currently a Ph.D. candidate in Control Science and Engineering at the Schoo
   **Shilei Wang**, Yipin Du, Yongkang Cheng, Pujian Lai, Dong Gao, Gong Cheng*.  
   **CVPRW 2026 URVIS Workshop.**
 
-- 📄 [June. 2026] **LTSTrack:VisualTrackingwithLong-termTemporal.**  
+- 📄 [June. 2026] **LTSTrack: Visual Tracking with Long-term Temporal.**  
   Zhaochuan Zeng, **Shilei Wang**, Yidong Song, Zhenhua Wang, J Ning*.  
   **Pattern Recognition (PR) (中科院一区; IF: 7.6).**
 
