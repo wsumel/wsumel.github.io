@@ -128,11 +128,11 @@ Our work on frame-by-frame annotation datasets got accepted by ACM MM 2021 (Oral
 
 ###  Honors 🌟
 
-- 🏛️ [Dec. 2026] Principal Investigator, **NSFC Young Student Basic Research Program (Ph.D. Track)**.
+- 🏛️ [Dec. 2026] Awarded the **NSFC Young Student Basic Research Program (Ph.D. Track)** as Principal Investigator.
 - 🎖️ [Nov. 2026] Selected into the **CAST Young Sci-Tech Talent Cultivation Program (Doctoral Student Special Program)**.
 - 📝 [May 2026] **ICML 2026 Silver Reviewer**.
 - 🌟 [Oct. 2025] **Outstanding Doctoral Student**, Northwestern Polytechnical University.
-- 🏛️ [June. 2025] Principal Investigator, **Doctoral Dissertation Innovation Fund of Northwestern Polytechnical University**.
+- 🏛️ [June. 2025] Awarded the **Doctoral Dissertation Innovation Fund of Northwestern Polytechnical University**.
 - 🎓 [June. 2024] **Outstanding Master's Thesis**, Northwest A&F University.
 
 ---
