@@ -16,6 +16,10 @@ I am currently a Ph.D. candidate in Control Science and Engineering at the Schoo
 
 ###  Publications 🧾
 
+- 📄 [Nov. 2026] **Dynamic Computational Load Adjustment Based on Scene Adaptation for Efficient Object Tracking.**  
+  **S Wang**, P Lai, J Ning, G Cheng*.  
+  **IEEE Transactions on Image Processing (TIP) (中科院一区; CCF-A类期刊).**
+
 - 📄 [Mar. 2026] Object Tracking in the Real World: URVIS 2026 Study and Benchmark.
 Andong Lu, Zhaodong Ding, ..., Shilei Wang, et al.
 CVPRW 2026 URVIS Workshop.
