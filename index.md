@@ -88,7 +88,7 @@ Our work on frame-by-frame annotation datasets got accepted by ACM MM 2021 (Oral
 
 </div>
 
-###  Publications 🧾
+##  Publications 🧾
 
 - 📄 [Nov. 2026] **Dynamic Computational Load Adjustment Based on Scene Adaptation for Efficient Object Tracking.**  
   **S Wang**, P Lai, J Ning, G Cheng*.  
@@ -126,7 +126,7 @@ Our work on frame-by-frame annotation datasets got accepted by ACM MM 2021 (Oral
 
 ---
 
-###  Honors 🌟
+##  Honors 🌟
 
 - 🏛️ [Dec. 2026] Awarded the **NSFC Young Student Basic Research Program (Ph.D. Track)** as Principal Investigator.
 - 🎖️ [Nov. 2026] Selected into the **CAST Young Sci-Tech Talent Cultivation Program (Doctoral Student Special Program)**.
@@ -137,7 +137,7 @@ Our work on frame-by-frame annotation datasets got accepted by ACM MM 2021 (Oral
 
 ---
 
-###  Awards 🏅
+##  Awards 🏅
 
 - 🥇 [Aug. 2026] **1st Prize**, "Dongfang Huiyan Cup" Remote Sensing Image Intelligent Processing Algorithm Competition — Small and Dim Target Detection and Tracking Track.
 - 🥈 [Mar. 2026] **2nd Place (Special Track)**, CVPRW 2026 URVIS Object Tracking Challenge.

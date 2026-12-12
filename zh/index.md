@@ -93,7 +93,7 @@ IoUNet++ 被 IET Computer Vision 接收 🎉
 
 </div>
 
-###  论文发表 🧾
+##  论文发表 🧾
 
 - 📄 [Nov. 2026] **Dynamic Computational Load Adjustment Based on Scene Adaptation for Efficient Object Tracking.**  
   **S Wang**, P Lai, J Ning, G Cheng*.  
@@ -131,7 +131,7 @@ IoUNet++ 被 IET Computer Vision 接收 🎉
 
 ---
 
-###  荣誉 🌟
+##  荣誉 🌟
 
 - 🏛️ [Dec. 2026] 获批**2026年度国家自然科学基金青年学生基础研究项目（博士研究生）**。
 - 🎖️ [Nov. 2026] 入选**中国科协青年科技人才培育工程博士生专项计划**。
@@ -142,7 +142,7 @@ IoUNet++ 被 IET Computer Vision 接收 🎉
 
 ---
 
-###  竞赛奖励 🏅
+##  竞赛奖励 🏅
 
 - 🥇 [Aug. 2026] “东方慧眼杯” 遥感影像智能处理算法大赛-弱小目标检测跟踪赛道 **一等奖**。
 - 🥈 [Mar. 2026] 在CVPRW URVIS 2026 Object Tracking Challenge 中获得 Special Track **第二名**。
